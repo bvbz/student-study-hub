@@ -1,39 +1,39 @@
 # Student Study Hub
 
 **Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Team members:** Evan Elchuk-Mazzaferro (Student A, [@bvbz](https://github.com/bvbz)) and Justys Villella (Student B, [@jvillella00](https://github.com/jvillella00))  
+**Repository URL:** https://github.com/bvbz/student-study-hub  
+**Project board:** https://github.com/users/jvillella00/projects/2
 
 ## Purpose
-This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
+This small website is a practice artifact for collaborative Git and GitHub workflows (CP390 SCM Shared Repository Project). Visual sophistication is not graded.
 
 ## Pages
-- `index.html` - main overview
-- `about.html` - key information
-- `contact.html` - resources or contact information
-- `style.css` - shared styles
+- `index.html` - home page: introduction and helpful study tips
+- `about.html` - about the Study Hub
+- `contact.html` - two public learning resources and how to use them
+- `style.css` - shared styles (cards, headings, spacing)
 
 ## How to view
-Open `index.html` in a browser. No packages, build, database, or server are required.
+Open `index.html` in a browser. No packages, build, database, or server are required. Use the Home / About / Contact links at the top of each page to move between pages.
 
-## Initial repository setup
-Student A: Create an EMPTY GitHub repository (do not initialize with a README, .gitignore, or license), clone it locally, copy all six starter files into that local clone, commit, push, then invite Student B. Ensure the hidden `.gitignore` file is included. Student B: Clone the same team repository to a separate local computer.
-
-Configure Git author name/email and confirm the email is linked to your GitHub account (or use your GitHub noreply email). For authenticated HTTPS pushes, use Git Credential Manager or a supported token-based sign-in rather than a GitHub account password.
-
-If your repository or GitHub Project board is private, grant the instructor access separately to both. The instructor's GitHub username will be provided in class.
-
-## Working agreement
-- Both students work locally in separate clones.
-- Do not commit directly to `main` after setup.
-- Create a feature branch for each issue; open a PR and request peer review.
-- Do not merge your own PR before partner review.
-- Use GitHub Projects and Issues to plan and track work. Link an Issue through `Closes #N` in the PR description.
-- Do any `git revert` demonstration on a separate branch, and merge through a reviewed PR.
+## How we worked
+- Student A created the empty repository, committed the starter files and invited Student B. Both students work in their own local clones.
+- Every change was made on a feature, conflict or hotfix branch and merged into `main` through a pull request reviewed by the partner. Issues are linked with `Closes #N`.
+- Tasks were tracked on the GitHub Projects board (To do / In progress / Done).
 
 ## Release
-**Version:** [add tag when released]  
-**Summary:** [describe finished changes]
+**Version:** v1.0  
+**Summary:**
+- Contact page: two public learning resources (Khan Academy, MDN Learn Web Development) - PR #5, closes #3
+- Home page: helpful study tips section - PR #6, closes #1
+- Planned merge conflict on the home page introduction, resolved by combining both students' wording - PRs #7 and #8
+- Styling: card spacing, rounded corners, blue headings and list spacing (developed with `git stash`) - PR #9, closes #4
+- Hotfix: study tips use the card style and an `<h3>` heading - PR #11, closes #10
+- README updated and annotated tag `v1.0` created from the final `main`
 
-## Sources (if applicable)
-Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
+## Sources
+- Khan Academy - https://www.khanacademy.org
+- MDN Learn Web Development - https://developer.mozilla.org/en-US/docs/Learn
+
+All page text was written by the team. No copyrighted images or text were used.
