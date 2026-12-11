@@ -27,6 +27,8 @@ Open `index.html` in a browser. No packages, build, database, or server are requ
 **Summary:**
 - Contact page: two public learning resources (Khan Academy, MDN Learn Web Development) - PR #5, closes #3
 - Home page: helpful study tips section - PR #6, closes #1
+- About page: explains the purpose of the Study hub and expands the key points - Closes #2
+- Supplementary operation: 'git revert' demo on a separate branch - PR #13
 - Planned merge conflict on the home page introduction, resolved by combining both students' wording - PRs #7 and #8
 - Styling: card spacing, rounded corners, blue headings and list spacing (developed with `git stash`) - PR #9, closes #4
 - Hotfix: study tips use the card style and an `<h3>` heading - PR #11, closes #10
